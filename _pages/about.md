@@ -53,6 +53,7 @@ My dissertation defense is scheduled for December 16, 2026.
     <li>Python</li><li>R Shiny</li><li>Flask</li><li>Machine Learning</li><li>Geospatial Analytics</li><li>Elasticsearch</li><li>Kibana</li>
   </ul>
   <div class="project-card__links">
+    <a href="{{ '/projects/opioid-surveillance/' | relative_url }}">Case study &amp; interactive demo</a>
     <a href="https://github.com/jessicabonnie/va-datathon-2017"><i class="fab fa-github" aria-hidden="true"></i> Source code</a>
     <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6088084/"><i class="fas fa-file-alt" aria-hidden="true"></i> Publication &amp; results</a>
   </div>
