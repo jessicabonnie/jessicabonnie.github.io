@@ -20,12 +20,14 @@ My dissertation defense is scheduled for December 16, 2026.
 
 ## Research
 
+Explore the algorithms behind these projects in the [Interactive Methods collection]({{ '/methods/' | relative_url }}).
+
 <section class="project-card" aria-labelledby="dandd-title">
   <h3 id="dandd-title">DandD — Sequence diversity and pangenome growth</h3>
   <p class="project-card__meta">Computational genomics · Published in iScience, 2024</p>
   <p>Efficiently measure how sequence content and diversity change as genomes are added to a collection, using genomic sketches.</p>
   <ul class="project-card__tags" aria-label="Methods"><li>Genomic sketching</li><li>Pangenomics</li><li>Efficient algorithms</li></ul>
-  <div class="project-card__links"><a href="https://github.com/jessicabonnie/dandd">Source code</a><a href="https://doi.org/10.1016/j.isci.2024.109054">Publication</a></div>
+  <div class="project-card__links"><a href="{{ '/research/dandd/' | relative_url }}">Interactive demo &amp; project</a><a href="https://github.com/jessicabonnie/dandd">Source code</a><a href="https://doi.org/10.1016/j.isci.2024.109054">Publication</a></div>
 </section>
 
 <section class="project-card" aria-labelledby="hammock-title">

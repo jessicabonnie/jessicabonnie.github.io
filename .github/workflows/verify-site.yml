@@ -21,7 +21,9 @@ jobs:
         env:
           JEKYLL_ENV: production
       - name: Test browser demo algorithm
-        run: node tests/mixed-stride.test.js
+        run: |
+          node tests/mixed-stride.test.js
+          node tests/delta-demo.test.js
       - name: Check defense-week output
         run: |
           python3 - <<'PY'
@@ -75,5 +77,27 @@ jobs:
           assert '/assets/js/mixed-stride.js' in demo_page.links
           assert (root / 'assets/js/mixed-stride.js').is_file()
           assert (root / 'assets/css/mixed-stride.css').is_file()
-          print('Homepage, navigation, 404, and local assets verified.')
+          for path, required_ids, scripts in (
+              ('methods/index.html', ('method-delta', 'method-stride'), ()),
+              ('research/dandd/index.html', ('delta-demo', 'delta-sequences', 'delta-k'), ('/assets/js/delta-demo.js', '/assets/css/delta-demo.css')),
+          ):
+              target = root / path
+              assert target.is_file(), path
+              parsed = Page()
+              parsed.feed(target.read_text())
+              assert all(i in parsed.ids for i in required_ids), path
+              for script in scripts:
+                  assert script in parsed.links and (root / script.lstrip('/')).is_file(), script
+              for link in parsed.links:
+                  u = urlsplit(link)
+                  if u.netloc not in ('', 'jessicabonnie.github.io') or u.scheme not in ('', 'http', 'https'):
+                      continue
+                  dest = root / u.path.lstrip('/')
+                  assert dest.is_file() or (dest / 'index.html').is_file(), link
+                  if u.fragment:
+                      linked = dest if dest.is_file() else dest / 'index.html'
+                      check = Page()
+                      check.feed(linked.read_text())
+                      assert u.fragment in check.ids, link
+          print('Homepage and interactive methods verified.')
           PY

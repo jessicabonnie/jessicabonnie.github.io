@@ -3,6 +3,8 @@ main:
     url: /#dissertation
   - title: Research
     url: /#research
+  - title: Interactive Methods
+    url: /methods/
   - title: Applied work
     url: /#applied-data-science
   - title: Publications

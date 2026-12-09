@@ -1,0 +1,14 @@
+.delta-demo label{display:block;font-weight:600;font-size:.85em;margin:.65rem 0 .25rem}
+.delta-demo textarea{width:100%;resize:vertical;min-height:6rem;font-family:monospace}
+.delta-demo input[type=range]{width:100%;accent-color:#0072B2}
+.delta-demo .delta-check input{margin-right:.35rem}
+.delta-presets{display:flex;flex-wrap:wrap;gap:.4rem}
+.delta-presets button{border:1px solid #888;border-radius:6px;padding:.35rem .6rem;background:transparent;color:inherit;font:inherit;font-size:.75em;cursor:pointer}
+.delta-demo :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.delta-note{font-size:.8em}
+.delta-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:.6rem;margin:1rem 0}
+.delta-stats div{border-top:1px solid rgba(127,127,127,.3);padding:.5rem 0;overflow-wrap:anywhere}
+.delta-stats span,.delta-stats strong{display:block}.delta-stats span{font-size:.75em}.delta-stats strong{font-size:1.1em;font-variant-numeric:tabular-nums}
+.delta-demo svg{display:block;width:100%;height:auto}.delta-table{overflow:auto}.delta-table table{font-size:.8em;white-space:nowrap;width:100%}
+.delta-demo details{margin:.75rem 0}.delta-demo summary{cursor:pointer;font-size:.85em}.delta-words{font-family:monospace;font-size:.75em;overflow-wrap:anywhere}
+#delta-error{font-size:.85em;color:inherit;font-weight:600}
