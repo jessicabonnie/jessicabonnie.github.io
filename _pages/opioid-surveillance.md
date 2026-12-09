@@ -20,6 +20,8 @@ The 2018 conference abstract describes greater socioeconomic heterogeneity among
 
 ## Exploring the archived data
 
+**[Launch the interactive strategy map]({{ '/files/opioid-strategy-map/' | relative_url }})** — select socioeconomic features, change the number of clusters, and explore individual Virginia localities. The demonstration performs clustering in your browser. Geographic boundaries come from the 2017 U.S. Census cartographic dataset via U.S. Atlas; a network connection is needed for the map, but the locality list and cluster summaries work without it.
+
 ![Five clusters of Virginia localities, showing counts, mean poverty, disability, SNAP participation, and a separate emergency department opioid overdose measure.]({{ '/images/opioid-socioeconomic-clusters.svg' | relative_url }})
 
 This AI-assisted retrospective example, prepared in December 2026, uses the archived datathon dataset. It groups 133 Virginia counties and independent cities by three socioeconomic indicators: poverty, household disability, and SNAP participation. The emergency department opioid overdose measure is shown separately and was not used to form the clusters. Values are unweighted locality averages, and the overdose measure remains in historical source units.
