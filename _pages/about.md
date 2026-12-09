@@ -67,6 +67,8 @@ Explore the algorithms behind these projects in the [Interactive Methods collect
 - Ordun, C., **Bonnie, J.**, Byun, J., Chong, D., Latham, R., and Wei, J. (2018). [Developing a Prototype Opioid Surveillance System at a 2-Day Virginia Hackathon](https://pmc.ncbi.nlm.nih.gov/articles/PMC6088084/). *Online Journal of Public Health Informatics*, 10(1). (Conference abstract.)
 - Onengut-Gumuscu, S., Chen, W.-M., Burren, O., et al. (2015). [Fine mapping of type 1 diabetes susceptibility loci and evidence for colocalization of causal variants with lymphoid gene enhancers](https://doi.org/10.1038/ng.3245). *Nature Genetics*, 47, 381–386. (Co-author.)
 
+- Garman, M., and **Bonnie, J.** (2009–2010). [Curvature of Surfaces in 3-Space](https://blogs.goucher.edu/verge/files/2016/01/Curvature_of.pdf). *Verge: The Goucher Journal of Undergraduate Writing*, 6. (Undergraduate publication.)
+
 ## Professional background
 
 **Booz Allen Hamilton (2015–2019)** — Strategic Innovations Group; ultimately Lead Data Scientist. I led teams developing applied machine learning and analytics solutions and built interactive tools to communicate data and support decision-making. My work included statistical modeling, natural language processing, and public health analytics.
@@ -79,6 +81,8 @@ Explore the algorithms behind these projects in the [Interactive Methods collect
 - MSE, Computer Science, Johns Hopkins University (2021).
 - BA, Mathematics, Goucher College (2011).
 - Jun Wu and Yan Zhang Fellowship, Johns Hopkins University (2019).
+
+- Outstanding Project in Multivariable Calculus and Differential Equations, Goucher College (2009); the project led to the undergraduate publication *Curvature of Surfaces in 3-Space*.
 
 ### Selected presentations
 
