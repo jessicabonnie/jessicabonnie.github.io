@@ -20,9 +20,28 @@ My dissertation defense is scheduled for December 16, 2026.
 
 ## Research
 
-- **[DandD](https://github.com/jessicabonnie/dandd):** Efficiently estimating sequence diversity, pangenome growth, and sequence similarity using genomic sketches.
-- **[hammock](https://github.com/jessicabonnie/hammock):** Sketch-based comparison of genomic intervals and sequences.
-- **Personalized sequence-to-function modeling:** Investigating whether genotypes inferred from RNA-seq can support models that predict individual gene expression.
+<section class="project-card" aria-labelledby="dandd-title">
+  <h3 id="dandd-title">DandD — Sequence diversity and pangenome growth</h3>
+  <p class="project-card__meta">Computational genomics · Published in iScience, 2024</p>
+  <p>Efficiently measure how sequence content and diversity change as genomes are added to a collection, using genomic sketches.</p>
+  <ul class="project-card__tags" aria-label="Methods"><li>Genomic sketching</li><li>Pangenomics</li><li>Efficient algorithms</li></ul>
+  <div class="project-card__links"><a href="https://github.com/jessicabonnie/dandd">Source code</a><a href="https://doi.org/10.1016/j.isci.2024.109054">Publication</a></div>
+</section>
+
+<section class="project-card" aria-labelledby="hammock-title">
+  <h3 id="hammock-title">hammock — Genomic interval similarity</h3>
+  <p class="project-card__meta">Computational genomics · Research software</p>
+  <p>Compare collections of genomic intervals or sequences using compact sketches. Explore how a shared sampling grid reduces the number of genomic positions processed while preserving coordinate consistency between datasets.</p>
+  <ul class="project-card__tags" aria-label="Methods"><li>HyperLogLog</li><li>BED intervals</li><li>Subsampling</li><li>Python</li><li>C++</li></ul>
+  <div class="project-card__links"><a href="{{ '/research/hammock/' | relative_url }}">Interactive demo &amp; project</a><a href="https://github.com/jessicabonnie/hammock">Source code</a></div>
+</section>
+
+<section class="project-card" aria-labelledby="seqfun-title">
+  <h3 id="seqfun-title">Personalized sequence-to-function modeling</h3>
+  <p class="project-card__meta">Computational genomics · Dissertation research</p>
+  <p>Investigating whether genotypes inferred from existing RNA-seq data can support models that predict individual gene expression, expanding the potential reuse of archived genomic datasets.</p>
+  <ul class="project-card__tags" aria-label="Methods"><li>RNA-seq</li><li>Genotype inference</li><li>Borzoi</li><li>Machine learning</li></ul>
+</section>
 
 ## Applied data science
 

@@ -1,0 +1,11 @@
+.stride-controls {display:grid;gap:.45rem;margin-bottom:1rem}
+.stride-controls label {font-size:.85em;font-weight:600;margin:0}
+.stride-controls input[type=range] {width:100%;margin:0 0 .5rem;accent-color:#0072B2}
+.stride-controls button {justify-self:start;padding:.4rem .7rem;border:1px solid #888;border-radius:6px;background:transparent;color:inherit;cursor:pointer}
+.stride-controls :focus-visible {outline:2px solid currentColor;outline-offset:3px}
+#stride-plot svg {width:100%;height:auto;display:block}
+.stride-stats {display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:.65rem;margin:1rem 0}
+.stride-stats div {border-top:1px solid rgba(127,127,127,.3);padding:.5rem 0}
+.stride-stats span,.stride-stats strong {display:block}
+.stride-stats span,.stride-note {font-size:.8em}
+.stride-stats strong {font-size:1.15em;font-variant-numeric:tabular-nums}

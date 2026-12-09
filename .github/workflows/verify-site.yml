@@ -20,6 +20,8 @@ jobs:
         run: bundle exec jekyll build --safe --trace
         env:
           JEKYLL_ENV: production
+      - name: Test browser demo algorithm
+        run: node tests/mixed-stride.test.js
       - name: Check defense-week output
         run: |
           python3 - <<'PY'
@@ -65,5 +67,13 @@ jobs:
               assert path.is_file() or (path / 'index.html').is_file(), link
               if u.fragment and u.path in ('', '/', '/index.html'):
                   assert u.fragment in page.ids, link
+          demo = root / 'research/hammock/index.html'
+          assert demo.is_file()
+          demo_page = Page()
+          demo_page.feed(demo.read_text())
+          assert 'stride-demo' in demo_page.ids
+          assert '/assets/js/mixed-stride.js' in demo_page.links
+          assert (root / 'assets/js/mixed-stride.js').is_file()
+          assert (root / 'assets/css/mixed-stride.css').is_file()
           print('Homepage, navigation, 404, and local assets verified.')
           PY

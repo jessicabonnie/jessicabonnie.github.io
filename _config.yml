@@ -165,6 +165,7 @@ exclude:
   - _publications
   - files
   - AGENTS.md
+  - tests
   - CONTRIBUTING.md
   - markdown_generator
   - talkmap
