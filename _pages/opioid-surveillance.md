@@ -18,21 +18,27 @@ We integrated data at the county level using FIPS codes and created two compleme
 
 The 2018 conference abstract describes greater socioeconomic heterogeneity among eastern Virginia localities than western ones under one five-cluster configuration. The prototype was designed for exploration, not as a validated predictive risk model or a deployed surveillance system.
 
-## Exploring the archived data
+## My contribution and original deliverables
 
-**[Launch the interactive strategy map]({{ '/projects/opioid-strategy-map/' | relative_url }})** — select socioeconomic features, change the number of clusters, and explore individual Virginia localities. The demonstration performs clustering in your browser. Geographic boundaries come from the 2017 U.S. Census cartographic dataset via U.S. Atlas; a network connection is needed for the map, but the locality list and cluster summaries work without it.
+I led the six-person team and contributed to the strategy-map software, including [interface controls](https://github.com/engineerchange/va-datathon-2017/commit/f8698a6a28b2ff3e65dade6aa8006a1bad138b55) and [feature-selection refinements](https://github.com/engineerchange/va-datathon-2017/commit/46b5331c4ed9d38b695287af19aa04145f13cfb8). The published abstract acknowledges my leadership. The work was a collaboration with Catherine Ordun, Jung Byun, Daewoo Chong, Richard Latham, and Joshua Wei.
 
-![Five clusters of Virginia localities, showing counts, mean poverty, disability, SNAP participation, and a separate emergency department opioid overdose measure.]({{ '/images/opioid-socioeconomic-clusters.svg' | relative_url }})
+[View the original strategy-map and Kibana dashboard illustrations in our 2018 conference abstract](https://pmc.ncbi.nlm.nih.gov/articles/PMC6088084/). The original source code and historical implementation are preserved in the [team repository](https://github.com/engineerchange/va-datathon-2017).
 
-This AI-assisted retrospective example, prepared in December 2026, uses the archived datathon dataset. It groups 133 Virginia counties and independent cities by three socioeconomic indicators: poverty, household disability, and SNAP participation. The emergency department opioid overdose measure is shown separately and was not used to form the clusters. Values are unweighted locality averages, and the overdose measure remains in historical source units.
+Locality-level data cannot establish individual behavior. The original prototype should not be treated as a validated basis for allocating treatment resources or directing law enforcement; reporting, healthcare access, population size, and uncertainty all matter.
 
-The example illustrates how communities with different socioeconomic profiles can be compared. It does not reproduce the exact published configuration, establish causality, or describe present-day Virginia. The overdose measure's denominator has not been independently verified.
+## Retrospective exploration — December 2026
 
-[Analysis script](https://github.com/jessicabonnie/va-datathon-2017/blob/master/portfolio/reproduce_clusters.py) · [Original clustering implementation](https://github.com/engineerchange/va-datathon-2017/blob/main/shiny/python/cluster.py)
+An AI coding agent generated the following reimplementation, exploratory analysis, and visualization under my direction. They are distinct from our original team deliverables and published results. The retrospective code and geographic rendering are not yet fully validated, and my independent review of the new analysis is pending.
 
-## My contribution and team
+**[Open the exploratory socioeconomic strategy map]({{ '/projects/opioid-strategy-map/' | relative_url }})** — change the socioeconomic indicators and number of groups. The map requires access to a pinned historical Census boundary dataset; a locality list and cluster summaries are available if the map does not load.
 
-I led the team and contributed to the strategy-map software, including feature selection and interface refinements. The original publication acknowledges my leadership. The work was a collaboration with Catherine Ordun, Jung Byun, Daewoo Chong, Richard Latham, and Joshua Wei.
+![Five illustrative clusters of Virginia localities showing counts and mean poverty, household disability, and SNAP participation.]({{ '/images/opioid-socioeconomic-clusters.svg' | relative_url }})
+
+The example uses 133 archived Virginia localities, grouped by standardized socioeconomic features. The default three variables and five clusters are illustrative, not optimized. Correlations and feature selection influence the partitions. Means are unweighted across localities; cluster colors are not risk categories.
+
+A retrospective data audit identified a probable mislabeled poverty variable and duplicate socioeconomic columns. The demonstration uses explicitly selected fields and does not include the problematic aliases. The archived emergency department opioid overdose values match 2015 source records, but outcome comparisons have been removed from the demo pending confirmation of the exact export definitions.
+
+[Data and methods audit, including feature sensitivity and provenance](https://github.com/jessicabonnie/va-datathon-2017/blob/master/portfolio/AUDIT.md) · [Reproducible figure script](https://github.com/jessicabonnie/va-datathon-2017/blob/master/portfolio/reproduce_clusters.py)
 
 ## Publication
 
