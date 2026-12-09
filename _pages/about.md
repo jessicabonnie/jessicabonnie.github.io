@@ -39,9 +39,9 @@ Explore the algorithms behind these projects in the [Interactive Methods collect
 </section>
 
 <section class="project-card" aria-labelledby="seqfun-title">
-  <h3 id="seqfun-title">Personalized sequence-to-function modeling</h3>
+  <h3 id="seqfun-title">Reusing RNA-seq–inferred genotypes for gene expression prediction</h3>
   <p class="project-card__meta">Computational genomics · Dissertation research</p>
-  <p>Investigating whether genotypes inferred from existing RNA-seq data can support models that predict individual gene expression, expanding the potential reuse of archived genomic datasets.</p>
+  <p>Evaluating whether genotypes inferred from archived RNA-seq can support personalized gene expression prediction, potentially expanding tissue-specific training cohorts beyond donors with paired whole-genome sequencing and RNA-seq.</p>
   <ul class="project-card__tags" aria-label="Methods"><li>RNA-seq</li><li>Genotype inference</li><li>Borzoi</li><li>Machine learning</li></ul>
 </section>
 

@@ -61,6 +61,43 @@ Adding an identical sequence cannot change the distinct k-mer sets or δ. Adding
 
 This is an educational exact-count implementation of the statistic, not DandD running in the browser. DandD uses Dashing for estimated counts and KMC for its optional exact mode; the toy explorer performs neither sketching nor DandD's search procedure.
 
+## k-independent Jaccard (KIJ)
+
+A conventional k-mer Jaccard similarity requires a fixed k. DandD proposes an alternative that uses δ for each sequence and their union, without requiring the same maximizing k for all three. Compare the two measures below.
+
+<section id="kij-demo" class="project-card delta-demo" aria-labelledby="kij-demo-title">
+  <h3 id="kij-demo-title">Sequence similarity across k</h3>
+  <p class="delta-note">Edit two synthetic DNA sequences (1–200 bases each). The default pair differs at one position.</p>
+  <label for="kij-a">Sequence A</label>
+  <textarea id="kij-a" rows="2" maxlength="200" spellcheck="false">ACGCTATGGCTAGTCAACGTACGT</textarea>
+  <label for="kij-b">Sequence B</label>
+  <textarea id="kij-b" rows="2" maxlength="200" spellcheck="false">ACGCTATGGATAGTCAACGTACGT</textarea>
+  <div class="delta-presets">
+    <button type="button" id="kij-identical">Make identical</button>
+    <button type="button" id="kij-mutation">One substitution</button>
+    <button type="button" id="kij-disjoint">Different sequences</button>
+  </div>
+  <label class="delta-check"><input id="kij-canonical" type="checkbox" checked> Canonical k-mers</label>
+  <label for="kij-k">Inspect fixed k: <output id="kij-k-value">5</output></label>
+  <input id="kij-k" type="range" min="1" max="24" value="5" step="1">
+  <p id="kij-error" role="status"></p>
+  <div id="kij-stats" class="delta-stats" aria-live="polite"></div>
+  <h4>Fixed-k Jaccard versus KIJ</h4>
+  <p class="delta-note">Blue: ordinary Jaccard as k varies. Orange dashed line: KIJ, independent of the inspection slider. The vertical guide marks the selected k.</p>
+  <div id="kij-curve"></div>
+  <h4>Three independent δ calculations</h4>
+  <div id="kij-deltas" class="delta-table"></div>
+  <p id="kij-formula" class="delta-note"></p>
+  <details><summary>Exact k-mer set counts by length</summary><div id="kij-counts" class="delta-table"></div></details>
+  <noscript><p>Enable JavaScript to explore the similarity calculation.</p></noscript>
+</section>
+
+For fixed k, Jaccard is the size of the intersection of the distinct k-mer sets divided by the size of their union. KIJ replaces the three cardinalities in the inclusion–exclusion expression with δ:
+
+**KIJ(A,B) = [δ(A) + δ(B) − δ(A ∪ B)] / δ(A ∪ B).**
+
+This is Equation 5 in the [published paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC10867639/). It is not the maximum or average of the fixed-k Jaccards, and the numerator is not a literal count of shared k-mers. The demo computes exact δ values, potentially at different maximizing lengths. It does not run Dashing, KMC, or the production search algorithm.
+
 ## Source and reproducibility
 
 - Bonnie, J. K., Ahmed, O. Y., and Langmead, B. (2024). [DandD: efficient measurement of sequence growth and similarity](https://doi.org/10.1016/j.isci.2024.109054). *iScience*, 27(3), 109054.
