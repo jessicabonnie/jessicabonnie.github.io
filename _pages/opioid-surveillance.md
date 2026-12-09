@@ -28,9 +28,9 @@ Locality-level data cannot establish individual behavior. The original prototype
 
 ## Retrospective exploration — December 2026
 
-An AI coding agent generated the following reimplementation, exploratory analysis, and visualization under my direction. They are distinct from our original team deliverables and published results. The retrospective code and geographic rendering are not yet fully validated, and my independent review of the new analysis is pending.
+An AI coding agent generated the following reimplementation, exploratory analysis, and visualization under my direction. They are distinct from our original team deliverables and published results. The code has passed computational regression checks and desktop/mobile browser tests. The default clustering agrees with scikit-learn, while some single-feature configurations are sensitive to ties. These checks do not establish scientific or policy validity; my independent review of the new analysis remains pending.
 
-**[Open the exploratory socioeconomic strategy map]({{ '/projects/opioid-strategy-map/' | relative_url }})** — change the socioeconomic indicators and number of groups. The map requires access to a pinned historical Census boundary dataset; a locality list and cluster summaries are available if the map does not load.
+**[Open the exploratory socioeconomic strategy map]({{ '/projects/opioid-strategy-map/' | relative_url }})** — change the socioeconomic indicators and number of groups. The map bundles 2017 Census boundaries for all 133 localities and can be used without external network requests after the page loads. A locality list and cluster summaries are available if geometry rendering fails.
 
 ![Five illustrative clusters of Virginia localities showing counts and mean poverty, household disability, and SNAP participation.]({{ '/images/opioid-socioeconomic-clusters.svg' | relative_url }})
 
