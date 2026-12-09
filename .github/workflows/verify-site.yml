@@ -46,10 +46,13 @@ jobs:
           assert 'Jessica Bonnie' in html
           assert 'The Longevity of Genomic Data' in html
           assert 'Goucher College' in html
+          assert 'Opioid Surveillance and Public Health Analytics' in html
+          assert 'https://github.com/jessicabonnie/va-datathon-2017' in page.links
+          assert 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6088084/' in page.links
           assert 'Booz Allen Hamilton' in html
           assert (root / 'images/jessica-bonnie.webp').is_file(), 'Missing profile image'
           assert any(urlsplit(link).path == '/images/jessica-bonnie.webp' for link in page.links), 'Profile image not rendered'
-          for anchor in ('dissertation', 'research', 'selected-publications', 'professional-background'):
+          for anchor in ('dissertation', 'research', 'applied-data-science', 'selected-publications', 'professional-background'):
               assert anchor in page.ids, anchor
           assert (root / '404.html').is_file()
           for unwanted in ('talkmap', 'files/paper1.pdf', 'publications/2009-10-01-paper-title-number-1', 'markdown_generator'):

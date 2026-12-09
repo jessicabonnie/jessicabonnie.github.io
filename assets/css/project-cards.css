@@ -1,0 +1,50 @@
+/* Reusable project cards; inherit the site's text and link colors. */
+.project-card {
+  border: 1px solid rgba(127, 127, 127, .3);
+  border-radius: 14px;
+  padding: 1.15rem;
+  margin: 1rem 0 1.5rem;
+}
+.project-card h3 { margin: 0 0 .55rem; font-size: 1.12em; line-height: 1.35; }
+.project-card p { margin: 0 0 .85rem; }
+.project-card .project-card__meta { font-size: .8em; }
+.project-card .project-card__tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  padding: 0;
+  margin: .75rem 0 1rem;
+}
+.project-card__tags li {
+  display: inline-block;
+  background: rgba(127, 127, 127, .12);
+  font-size: .72em;
+  line-height: 1.4;
+  border-radius: 6px;
+  padding: .3rem .5rem;
+  margin: 0;
+}
+.project-card__links {
+  border-top: 1px solid rgba(127, 127, 127, .25);
+  padding-top: .85rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+.project-card__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  border: 1px solid rgba(127, 127, 127, .45);
+  border-radius: 999px;
+  padding: .35rem .7rem;
+  text-decoration: none;
+  font-size: .8em;
+  min-height: 32px;
+}
+.project-card__links a:hover, .project-card__links a:focus-visible { text-decoration: underline; }
+.project-card__links a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 480px) {
+  .project-card { padding: .9rem; }
+}

@@ -3,6 +3,8 @@ main:
     url: /#dissertation
   - title: Research
     url: /#research
+  - title: Applied work
+    url: /#applied-data-science
   - title: Publications
     url: /#selected-publications
   - title: Background

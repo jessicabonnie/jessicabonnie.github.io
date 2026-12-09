@@ -24,6 +24,21 @@ My dissertation defense is scheduled for December 16, 2026.
 - **[hammock](https://github.com/jessicabonnie/hammock):** Sketch-based comparison of genomic intervals and sequences.
 - **Personalized sequence-to-function modeling:** Investigating whether genotypes inferred from RNA-seq can support models that predict individual gene expression.
 
+## Applied data science
+
+<section class="project-card" aria-labelledby="opioid-project-title">
+  <h3 id="opioid-project-title">Opioid Surveillance and Public Health Analytics</h3>
+  <p class="project-card__meta">2017–2018 · Booz Allen Hamilton · Team Lead</p>
+  <p>I led a six-person data science team in developing an opioid surveillance prototype at the Virginia Governor’s Opioid Addiction Crisis Datathon. The project combined public health, socioeconomic, and criminal justice data to explore county-level risk patterns and help inform local response strategies.</p>
+  <ul class="project-card__tags" aria-label="Technologies and methods">
+    <li>Python</li><li>R Shiny</li><li>Flask</li><li>Machine Learning</li><li>Geospatial Analytics</li><li>Elasticsearch</li><li>Kibana</li>
+  </ul>
+  <div class="project-card__links">
+    <a href="https://github.com/jessicabonnie/va-datathon-2017"><i class="fab fa-github" aria-hidden="true"></i> Source code</a>
+    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6088084/"><i class="fas fa-file-alt" aria-hidden="true"></i> Publication &amp; results</a>
+  </div>
+</section>
+
 ## Selected publications
 
 - **Bonnie, J. K.**, Ahmed, O. Y., and Langmead, B. (2024). [DandD: Efficient measurement of sequence growth and similarity](https://doi.org/10.1016/j.isci.2024.109054). *iScience*, 27(3), 109054.
