@@ -44,7 +44,11 @@ jobs:
           html = home.read_text()
           page.feed(html)
           assert 'Jessica Bonnie' in html
-          assert 'December 16, 2026' in html
+          assert 'The Longevity of Genomic Data' in html
+          assert 'Goucher College' in html
+          assert 'Booz Allen Hamilton' in html
+          assert (root / 'images/jessica-bonnie.webp').is_file(), 'Missing profile image'
+          assert any(urlsplit(link).path == '/images/jessica-bonnie.webp' for link in page.links), 'Profile image not rendered'
           for anchor in ('dissertation', 'research', 'selected-publications', 'professional-background'):
               assert anchor in page.ids, anchor
           assert (root / '404.html').is_file()
