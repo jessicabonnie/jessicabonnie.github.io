@@ -1,0 +1,2 @@
+# Website maintenance
+Preserve the Academic Pages theme. Use only verified public-safe professional information. Never import private resume inventory or private dissertation data. Keep defense status scheduled until user confirms outcome; degree conferral is separate. Remove template examples from rendered pages. Prioritize mobile, accessibility, working links and build verification. After defense expand CV, publications, teaching and research pages; add an approved headshot. Historical WordPress blog is an archive, not current career status.
