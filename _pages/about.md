@@ -22,6 +22,10 @@ My dissertation defense is scheduled for December 16, 2026.
 - **[hammock](https://github.com/jessicabonnie/hammock):** Sketch-based comparison of genomic intervals and sequences.
 - **Personalized sequence-to-function modeling:** Investigating whether genotypes inferred from RNA-seq can support models that predict individual gene expression.
 
+## Applied data science
+
+- **[Opioid surveillance and public health analytics]({{ '/projects/opioid-surveillance/' | relative_url }}):** Led a six-person team at the 2017 Virginia Datathon to develop an exploratory public health surveillance prototype using geographic clustering and interactive dashboards. Includes the published results, source code, and a retrospective analysis of archived data.
+
 ## Selected publications
 
 - **Bonnie, J. K.**, Ahmed, O. Y., and Langmead, B. (2024). [DandD: Efficient measurement of sequence growth and similarity](https://doi.org/10.1016/j.isci.2024.109054). *iScience*, 27(3), 109054.
